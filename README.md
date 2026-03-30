@@ -2,9 +2,9 @@
 
 #### **COMPANY**: CODETECH IT SOLUTIONS
 #### **NAME**: ANJALI T
-#### **INTERN ID**: CT08IWY       
+#### **INTERN ID**: CTIS6602      
 #### **DOMAIN**: JAVA
-#### **BATCH DURATION**: January 5th, 2025 to February 5th, 2025
+#### **BATCH DURATION**: March 2, 2026 to March 30, 2026
 #### **MENTOR NAME**: Neela Santhosh Kumar
 
 ## **DESCRIPTION OF THE TASK**:
